@@ -70,6 +70,29 @@ iris-random-forest-encoding/
 
 └── .gitignore
 
+## Key Findings
+
+* Applied Label Encoding and One-Hot Encoding to the target variable.
+* Trained a Random Forest Classifier on the Iris dataset.
+* Evaluated model performance using accuracy and precision metrics.
+* Observed that both encoding methods produced similar performance results.
+
+## Skills Demonstrated
+
+* Data Preprocessing
+* Label Encoding
+* One-Hot Encoding
+* Random Forest Classification
+* Model Evaluation
+* Python
+* Scikit-learn
+* Jupyter Notebook
+
+## Learning Outcome
+
+This project helped in understanding how different target encoding techniques affect (or do not affect) the performance of a Random Forest classifier in a multiclass classification problem.
+
+
 ## Author
 
 Data Science Portfolio Project
